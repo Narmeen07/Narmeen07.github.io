@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Narmeen Oozeer · Interpretability research</title>
+<meta name="description" content="Narmeen Oozeer is a Research Scientist at Martian and a PhD student at the University of Toronto and the Vector Institute, working on interpretability and the geometry of neural network representations.">
+<link rel="canonical" href="https://narmeen07.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Narmeen Oozeer · Interpretability research">
+<meta property="og:description" content="Interpretability and the geometry of neural network representations. Research Scientist at Martian, PhD student at Toronto and Vector.">
+<meta property="og:url" content="https://narmeen07.github.io/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Narmeen Oozeer",
+  "alternateName": "Narmeen Fatimah Oozeer",
+  "url": "https://narmeen07.github.io/",
+  "jobTitle": "Research Scientist",
+  "worksFor": { "@type": "Organization", "name": "Martian", "url": "https://withmartian.com" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "University of Ottawa" },
+    { "@type": "CollegeOrUniversity", "name": "Saint Mary's University" }
+  ],
+  "affiliation": [
+    { "@type": "CollegeOrUniversity", "name": "University of Toronto" },
+    { "@type": "Organization", "name": "Vector Institute" }
+  ],
+  "knowsAbout": ["Mechanistic interpretability", "Activation steering", "Riemannian geometry", "Machine learning"],
+  "sameAs": ["https://github.com/Narmeen07"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top" id="topbar">
+  <a class="brand" href="#top" aria-label="Narmeen Oozeer, back to top">
+    <svg viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><use href="#mark"/></svg>
+    <span>Narmeen Oozeer</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a class="hide-sm" href="#timeline">Timeline</a>
+    <a class="hide-sm" href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ─────────────── Hero ─────────────── -->
+<section class="hero" id="top">
+  <div class="hero-text">
+    <p class="eyebrow">Interpretability <i>·</i> Geometry of representations</p>
+    <h1>Narmeen <em>Oozeer</em></h1>
+    <p class="role">
+      Research Scientist at <a href="https://withmartian.com">Martian</a>.
+      PhD student at the <a href="https://web.cs.toronto.edu">University of Toronto</a>
+      and the <a href="https://vectorinstitute.ai">Vector Institute</a>, advised by Zhijing Jin.
+    </p>
+    <p class="lead">
+      I work on discovering structure directly from a model&rsquo;s representations,
+      while relaxing some of the strong simplicity assumptions we usually make
+      in interpretability. I am also working towards a theory of why these
+      representations arise and what drives them during training, and trying
+      to understand what happens at scale, under pressures such as generalisation.
+    </p>
+    <ul class="links">
+      <li><a class="btn solid" href="mailto:narmeen@withmartian.com">Email me</a></li>
+      <li><a class="btn" href="#publications">Publications</a></li>
+      <li><a class="btn" href="https://github.com/Narmeen07">GitHub</a></li>
+    </ul>
+  </div>
+
+  <figure class="photo">
+    <span class="photo-frame"><mark class="todo">photo</mark><img src="assets/me.jpg" alt="Portrait of Narmeen Oozeer" onload="this.parentNode.classList.add('ok')" onerror="this.remove()"></span>
+  </figure>
+</section>
+
+<!-- ─────────────── Research ─────────────── -->
+<section class="sec" id="research">
+  <header class="sec-head"><span class="num">01</span><h2>Research</h2></header>
+  <div class="sec-body">
+    <p class="statement">
+      My long-term goal is to turn interpretability from heuristic-driven analysis into a
+      <em>principled science</em>, one whose findings inform how models are trained, designed and deployed.
+    </p>
+
+    <div class="themes">
+      <article class="theme">
+        <svg class="glyph" viewBox="0 0 40 40" aria-hidden="true"><path d="M5 30 C 12 6, 26 6, 35 24" /><path class="dash" d="M5 30 L35 24"/><circle cx="5" cy="30" r="2.4"/><circle cx="35" cy="24" r="2.4"/></svg>
+        <h3>Steering along the data, not through it</h3>
+        <p>Linear steering adds one fixed direction to a model&rsquo;s activations. That works until the concept bends. K-Steering replaces the fixed direction with gradients of a non-linear classifier. Riemannian-Manifold Steering goes further: it learns the geometry of activation space and steers along geodesics, with no labels needed.</p>
+        <p class="refs"><a href="https://arxiv.org/abs/2605.24942">Riemannian-Manifold Steering</a><a href="https://arxiv.org/abs/2505.24535">Beyond Linear Steering</a></p>
+      </article>
+
+      <article class="theme">
+        <svg class="glyph" viewBox="0 0 40 40" aria-hidden="true"><circle cx="8.5" cy="20" r="5.5"/><circle cx="31.5" cy="20" r="5.5"/><path d="M17 20 H23.4"/><path d="M20.6 17.2 L23.4 20 L20.6 22.8"/></svg>
+        <h3>Moving interventions between models</h3>
+        <p>If different models converge on similar representations, a fix found in one should carry over to another. We showed that steering vectors for backdoor removal and for refusing harmful prompts can be transferred between language models, through learned maps between their activation spaces.</p>
+        <p class="refs"><a href="https://arxiv.org/abs/2503.04429">Activation Space Interventions Can Be Transferred</a></p>
+      </article>
+
+      <article class="theme">
+        <svg class="glyph" viewBox="0 0 40 40" aria-hidden="true"><path d="M6 33 V22 M13 33 V10 M20 33 V17 M27 33 V26 M34 33 V14"/><path class="dash" d="M4 33 H36"/></svg>
+        <h3>Why features take the shape they do</h3>
+        <p>Networks store more features than they have dimensions, so features must share space. Spectral Superposition asks why they settle into the shapes they do, and reads the answer off the spectrum of the model&rsquo;s weights. In toy models, once capacity runs out, features are forced onto single eigenspaces and into tight frames. I see it as a lens on what happens during training.</p>
+        <p class="refs"><a href="https://arxiv.org/abs/2602.02224">Spectral Superposition</a></p>
+      </article>
+
+      <article class="theme">
+        <svg class="glyph" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 7 V33 M12 33 H28 M8 13 H32"/><path d="M8 13 L4 23 H12 Z M32 13 L28 23 H36 Z"/></svg>
+        <h3>Actionable interpretability</h3>
+        <p>I want interpretability to be useful for safety. For that, its findings have to be checkable: Make Mechanistic Interpretability Auditable argues that the field needs a standing review process, so that results can be trusted where the stakes are high. I hold alignment evaluations to the same standard: proper science, with results that are robust and statistically significant.</p>
+        <p class="refs"><a href="https://arxiv.org/abs/2606.00033">Make Mech Interp Auditable</a><a href="https://arxiv.org/abs/2601.22548">Are LLM Evaluators Really Narcissists?</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────── Publications ─────────────── -->
+<section class="sec" id="publications">
+  <header class="sec-head"><span class="num">02</span><h2>Publications</h2></header>
+  <div class="sec-body">
+
+    <h3 class="year">2026</h3>
+    <ul class="pubs">
+      <li class="pub">
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2606.26836">The Capability Frontier: Benchmarks Miss 82% of Model Performance</a>
+          <p class="pub-authors">Bradley Fowler, Ryan Smith, Daniel Thi Graviet, William Myers, Joshua Greaves, <b>Narmeen Fatimah Oozeer</b>, Antía García, Philip Quirke, Amirali Abdullah, Fazl Barez, Shriyash Kaustubh Upadhyay</p>
+        </div>
+        <span class="tag hot" title="ICLR 2026 Workshop on Data Problems for Foundation Models, oral presentation">ICLR 2026 Workshop · Oral</span>
+      </li>
+      <li class="pub">
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2605.24942">Riemannian-Manifold Steering: Geometry-Aware Generative Autoencoders for Label-Free Steering</a>
+          <p class="pub-authors"><b>Narmeen Oozeer</b>, Shivam Raval, Philip Quirke, Manikandan Ravikiran, Jeff Phillips, Shriyash Upadhyay, Amirali Abdullah</p>
+        </div>
+        <span class="tag">Preprint</span>
+      </li>
+      <li class="pub">
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2606.00033">Make Mechanistic Interpretability Auditable: A Call to Develop Guidelines via Continuous Collaborative Reviewing</a>
+          <p class="pub-authors">Michael Lan, <b>Narmeen Fatimah Oozeer</b>, Chaithanya Bandi, Philip Quirke, Austin Meek, Fazl Barez, Amirali Abdullah</p>
+        </div>
+        <span class="tag hot" title="ACL 2026 main conference, oral presentation">ACL 2026 · Oral</span>
+      </li>
+      <li class="pub">
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2602.02224">Spectral Superposition: A Theory of Feature Geometry</a>
+          <p class="pub-authors">Georgi Ivanov, <b>Narmeen Oozeer</b>, Shivam Raval, Tasana Pejovic, Shriyash Upadhyay, Amir Abdullah</p>
+        </div>
+        <span class="tag">Preprint</span>
+      </li>
+      <li class="pub">
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2601.22548">Are LLM Evaluators Really Narcissists? Sanity Checking Self-Preference Evaluations</a>
+          <p class="pub-authors">Dani Roytburg, Matthew Bozoukov, Matthew Nguyen, Jou Barzdukas, Mackenzie Puig-Hall, <b>Narmeen Oozeer</b></p>
+        </div>
+        <span class="tag" title="ICML 2026 main conference">ICML 2026</span>
+      </li>
+    </ul>
+
+    <h3 class="year">2025</h3>
+    <ul class="pubs">
+      <li class="pub">
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2510.25884">Approximating Human Preferences Using a Multi-Judge Learned System</a>
+          <p class="pub-authors">Eitán Sprejer, Fernando Avalos, Augusto Bernardi, Jose Pedro Brito de Azevedo Faustino, Jacob Haimes, <b>Narmeen Fatimah Oozeer</b></p>
+        </div>
+        <span class="tag" title="NeurIPS 2025 Workshop on Reliable ML from Unreliable Data">NeurIPS 2025 Workshop</span>
+      </li>
+      <li class="pub">
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2510.14053">Position: Require Frontier AI Labs To Release Small &ldquo;Analog&rdquo; Models</a>
+          <p class="pub-authors">Shriyash Upadhyay, Chaithanya Bandi, <b>Narmeen Oozeer</b>, Philip Quirke</p>
+        </div>
+        <span class="tag">NeurIPS 2025</span>
+      </li>
+      <li class="pub">
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2505.24535">Beyond Linear Steering: Unified Multi-Attribute Control for Language Models</a>
+          <p class="pub-authors"><b>Narmeen Oozeer</b>, Luke Marks, Shreyans Jain, Fazl Barez, Amirali Abdullah</p>
+        </div>
+        <span class="tag" title="Findings of EMNLP 2025">EMNLP 2025 Findings</span>
+      </li>
+      <li class="pub">
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2503.04429">Activation Space Interventions Can Be Transferred Between Large Language Models</a>
+          <p class="pub-authors"><b>Narmeen Oozeer</b>, Dhruv Nathawani, Nirmalendu Prakash, Michael Lan, Abir Harrasse, Amirali Abdullah</p>
+        </div>
+        <span class="tag" title="ICML 2025 main conference">ICML 2025</span>
+      </li>
+    </ul>
+
+    <h3 class="year">2024</h3>
+    <ul class="pubs">
+      <li class="pub">
+        <div>
+          <a class="pub-title" href="https://arxiv.org/abs/2412.00944">Bilinear Convolution Decomposition for Causal RL Interpretability</a>
+          <p class="pub-authors"><b>Narmeen Oozeer</b>, Sinem Erisken, Alice Rigg</p>
+        </div>
+        <span class="tag">Preprint</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ─────────────── Timeline ─────────────── -->
+<section class="sec" id="timeline">
+  <header class="sec-head"><span class="num">03</span><h2>Timeline</h2></header>
+  <div class="sec-body">
+    <ol class="tl">
+      <li class="tl-award">
+        <span class="when">Dec 2026</span>
+        <div><h3>Won the Model Genealogy Hackathon</h3><p class="tl-sub"><mark class="todo">Which prize, and who organised it?</mark></p></div>
+      </li>
+      <li class="tl-role">
+        <span class="when">Aug 2026</span>
+        <div><h3>Started my PhD at the University of Toronto and the Vector Institute</h3><p class="tl-sub">Advised by Zhijing Jin.</p></div>
+      </li>
+      <li class="tl-award">
+        <span class="when"><mark class="todo">2026</mark></span>
+        <div><h3>ICML Silver Reviewer Award</h3><p class="tl-sub">I review for NeurIPS, ICML, ICLR and AAAI.</p></div>
+      </li>
+      <li class="tl-paper">
+        <span class="when">May 2026</span>
+        <div>
+          <span class="kicker">Pondering the nature of representations</span>
+          <a class="pub-title" href="https://arxiv.org/abs/2605.24942">Riemannian-Manifold Steering: Geometry-Aware Generative Autoencoders for Label-Free Steering</a>
+          <p class="tl-what">Recasts steering as finding geodesics on activation space, under a metric pulled back from the model&rsquo;s output distribution. Linear and spline steering come out as special cases, and it needs no per-prompt labels.</p>
+          <p class="tl-tags"><span class="tag first">First author</span><span class="tag">Preprint</span></p>
+        </div>
+      </li>
+      <li class="tl-paper">
+        <span class="when">Feb 2026</span>
+        <div>
+          <span class="kicker">Pondering the nature of representations</span>
+          <a class="pub-title" href="https://arxiv.org/abs/2602.02224">Spectral Superposition: A Theory of Feature Geometry</a>
+          <p class="tl-what">Asks why features take the shape they do, and reads the answer off the spectrum of a model&rsquo;s weights. In toy models, once capacity runs out, features are forced onto single eigenspaces and into tight frames.</p>
+          <p class="tl-tags"><span class="tag">Preprint</span></p>
+        </div>
+      </li>
+      <li class="tl-also">
+        <span class="when">2026</span>
+        <p>Also, as co-author: <a href="https://arxiv.org/abs/2606.26836">The Capability Frontier</a> (ICLR workshop, oral) <i>·</i> <a href="https://arxiv.org/abs/2606.00033">Make Mechanistic Interpretability Auditable</a> (ACL, oral) <i>·</i> <a href="https://arxiv.org/abs/2601.22548">Are LLM Evaluators Really Narcissists?</a> (ICML)</p>
+      </li>
+      <li class="tl-award">
+        <span class="when"><mark class="todo">2026</mark></span>
+        <div><h3>Judge, Martian Interpretability Prize</h3><p class="tl-sub">A $1M prize for mechanistic interpretability of code generation.</p></div>
+      </li>
+      <li class="tl-role">
+        <span class="when">Oct 2025</span>
+        <div><h3>Became a Research Scientist at <a href="https://withmartian.com">Martian</a></h3></div>
+      </li>
+      <li class="tl-award">
+        <span class="when"><mark class="todo">Jun 2025</mark></span>
+        <div><h3>Organiser and judge, Apart × Martian Mechanistic Router Interpretability Hackathon</h3></div>
+      </li>
+      <li class="tl-paper">
+        <span class="when">May 2025</span>
+        <div>
+          <span class="kicker">First EMNLP paper, as first author</span>
+          <a class="pub-title" href="https://arxiv.org/abs/2505.24535">Beyond Linear Steering: Unified Multi-Attribute Control for Language Models</a>
+          <p class="tl-what">Introduces K-Steering: one non-linear classifier on a model&rsquo;s activations, whose gradients give the steering direction for several attributes at once. It outperforms strong baselines across three model families, on two new benchmarks.</p>
+          <p class="tl-tags"><span class="tag">EMNLP 2025 Findings</span></p>
+        </div>
+      </li>
+      <li class="tl-paper">
+        <span class="when">Mar 2025</span>
+        <div>
+          <span class="kicker">First ICML paper, as first author</span>
+          <a class="pub-title" href="https://arxiv.org/abs/2503.04429">Activation Space Interventions Can Be Transferred Between Large Language Models</a>
+          <p class="tl-what">Shows that safety interventions, backdoor removal and refusal steering, transfer between models through learned maps between their activation spaces, across Llama, Qwen and Gemma. A smaller model can be used to align a larger one.</p>
+          <p class="tl-tags"><span class="tag">ICML 2025</span></p>
+        </div>
+      </li>
+      <li class="tl-also">
+        <span class="when">2025</span>
+        <p>Also, as co-author: <a href="https://arxiv.org/abs/2510.14053">Position: Require Frontier AI Labs To Release Small &ldquo;Analog&rdquo; Models</a> (NeurIPS) <i>·</i> <a href="https://arxiv.org/abs/2510.25884">Approximating Human Preferences Using a Multi-Judge Learned System</a> (NeurIPS workshop)</p>
+      </li>
+      <li class="tl-paper">
+        <span class="when">Dec 2024</span>
+        <div>
+          <span class="kicker">First author</span>
+          <a class="pub-title" href="https://arxiv.org/abs/2412.00944">Bilinear Convolution Decomposition for Causal RL Interpretability</a>
+          <p class="tl-what">Replaces the non-linearities in a convolutional RL agent with bilinear layers, so that its weights can be decomposed directly, and uses this to test causally how a maze-solving agent tracks its target. From my AI Safety Camp project.</p>
+          <p class="tl-tags"><span class="tag">Preprint</span></p>
+        </div>
+      </li>
+      <li class="tl-role">
+        <span class="when">Oct 2024</span>
+        <div><h3>Accepted as a Research Fellow at <a href="https://withmartian.com">Martian</a></h3><p class="tl-sub">Later Research Engineer.</p></div>
+      </li>
+      <li class="tl-role">
+        <span class="when">Jan – Jul 2024</span>
+        <div><h3><a href="https://www.aisafety.camp">AI Safety Camp</a> <span>Research Fellow</span></h3></div>
+      </li>
+      <li class="tl-role">
+        <span class="when">Oct 2023 – Jan 2024</span>
+        <div><h3><a href="https://sparai.org">SPAR</a> <span>Research Fellow</span></h3></div>
+      </li>
+      <li class="tl-role">
+        <span class="when">Jul – Sep 2023</span>
+        <div><h3><a href="https://www.apartresearch.com">Apart Research</a> <span>Mechanistic Interpretability Researcher</span></h3></div>
+      </li>
+      <li class="tl-role">
+        <span class="when">May – Jul 2021</span>
+        <div><h3>Saint Mary&rsquo;s University <span>Undergraduate Research Assistant</span></h3></div>
+      </li>
+      <li class="tl-award">
+        <span class="when">2018</span>
+        <div><h3>Government of Mauritius Laureate Scholarship</h3></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ─────────────── Education ─────────────── -->
+<section class="sec" id="education">
+  <header class="sec-head"><span class="num">04</span><h2>Education</h2></header>
+  <div class="sec-body">
+    <ul class="rows">
+      <li class="row">
+        <span class="when">2026 – now</span>
+        <div>
+          <h3>University of Toronto &amp; Vector Institute <span>PhD, Computer Science</span></h3>
+          <p>Direct-entry PhD, advised by Zhijing Jin.</p>
+        </div>
+      </li>
+      <li class="row">
+        <span class="when">2021 – 2024</span>
+        <div>
+          <h3>University of Ottawa <span>Joint Honours BSc, Mathematics &amp; Computer Science</span></h3>
+          <p>Thesis: <em>Learning Koopman Operators to Approximate the Three-Body Problem</em>, supervised by Tanya Schmah. French immersion stream. Merit Award and Dean&rsquo;s List.</p>
+        </div>
+      </li>
+      <li class="row">
+        <span class="when">2019 – 2021</span>
+        <div>
+          <h3>Saint Mary&rsquo;s University, Halifax <span>Mathematics &amp; Computer Science</span></h3>
+          <p>Dean&rsquo;s Undergraduate Research Award.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ─────────────── About ─────────────── -->
+<section class="sec" id="about">
+  <header class="sec-head"><span class="num">05</span><h2>Beyond the papers</h2></header>
+  <div class="sec-body">
+    <p class="prose">
+      I grew up in Mauritius, moved to Halifax for university in 2019, then on to Ottawa,
+      and I now live in Berkeley and work in San Francisco. Not a straight line, which seems fitting.
+    </p>
+
+    <figure class="trip">
+      <div class="globe-stage">
+        <canvas id="globe" role="img"
+          aria-label="A globe drawn in dots. A solid line follows the surface from Mauritius to Halifax, on to Ottawa, then to San Francisco. Dashed straight lines join the same places through the inside of the planet."></canvas>
+      </div>
+      <ol class="legs">
+        <li class="city" data-city="0"><b>Mauritius <span class="flag" title="Mauritius"><i></i><i></i><i></i><i></i></span></b><span class="note">where I grew up</span></li>
+        <li class="leg" data-leg="0" tabindex="0">
+          <span><svg width="20" height="8" aria-hidden="true"><line x1="1" y1="4" x2="19" y2="4" stroke="#17181c" stroke-width="2.2" stroke-linecap="round"/></svg><b data-km>14,007</b> km on the surface</span>
+          <span class="chord"><svg width="20" height="8" aria-hidden="true"><line x1="1" y1="4" x2="19" y2="4" stroke="#e2573a" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/></svg><b data-chord>11,351</b> km through the Earth <i>(&minus;<b data-save>2,656</b>)</i></span>
+        </li>
+        <li class="city" data-city="1"><b>Halifax</b><span class="note">2019 · Saint Mary&rsquo;s</span></li>
+        <li class="leg" data-leg="1" tabindex="0">
+          <span><svg width="20" height="8" aria-hidden="true"><line x1="1" y1="4" x2="19" y2="4" stroke="#17181c" stroke-width="2.2" stroke-linecap="round"/></svg><b data-km>955</b> km on the surface</span>
+          <span class="chord"><svg width="20" height="8" aria-hidden="true"><line x1="1" y1="4" x2="19" y2="4" stroke="#e2573a" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/></svg><b data-chord>955</b> km through the Earth <i>(&minus;<b data-save>0.9</b>)</i></span>
+        </li>
+        <li class="city" data-city="2"><b>Ottawa</b><span class="note">2021 · uOttawa</span></li>
+        <li class="leg" data-leg="2" tabindex="0">
+          <span><svg width="20" height="8" aria-hidden="true"><line x1="1" y1="4" x2="19" y2="4" stroke="#17181c" stroke-width="2.2" stroke-linecap="round"/></svg><b data-km>3,920</b> km on the surface</span>
+          <span class="chord"><svg width="20" height="8" aria-hidden="true"><line x1="1" y1="4" x2="19" y2="4" stroke="#e2573a" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/></svg><b data-chord>3,858</b> km through the Earth <i>(&minus;<b data-save>62</b>)</i></span>
+        </li>
+        <li class="city now" data-city="3"><b>San Francisco</b><span class="note">now · Martian</span></li>
+      </ol>
+      <figcaption>
+        <p><b>Not a straight line.</b> Each solid line is a geodesic: the shortest path under the round metric on a sphere of radius 6,371 km. Each dashed line is the straight shortcut through the Earth. Over a short hop the two almost agree. Over a long one they do not. Flat is a fine approximation, but only locally. Much of my research starts from the same observation about the insides of neural networks.</p>
+        <p><b>Nearly antipodal.</b> San Francisco is about as far from Mauritius as the planet allows: <span data-direct>18,061</span> km direct, where the most two places can be apart is <span data-max>20,015</span> km. The exact antipode of Mauritius is in the Pacific, 1,954 km due south of San Francisco, and the direct path between the two runs almost exactly over the North Pole.</p>
+        <div class="legend">
+          <span><b data-total>18,882</b>&nbsp;km in all, on the surface</span>
+          <span><svg width="26" height="8" aria-hidden="true"><line x1="2" y1="4" x2="25" y2="4" stroke="#17181c" stroke-width="2" stroke-dasharray="0.1 5" stroke-linecap="round"/></svg> direct, over the pole</span>
+          <button type="button" id="globe-replay" class="mini">Replay <span aria-hidden="true">↻</span></button>
+        </div>
+      </figcaption>
+    </figure>
+
+    <p class="prose">
+      I like maths you can play with, which is why there is a globe on this page.
+      Away from research I write maths lecture notes for fun, in the old order of definition,
+      lemma, theorem. I read topology with no deadline attached. I have recently become a hiker,
+      and I am getting to know San Francisco one neighbourhood at a time.
+    </p>
+  </div>
+</section>
+
+<!-- ─────────────── Contact ─────────────── -->
+<section class="sec contact" id="contact">
+  <header class="sec-head"><span class="num">06</span><h2>Contact</h2></header>
+  <div class="sec-body">
+    <p class="big">
+      The best way to reach me is email:<br>
+      <a href="mailto:narmeen@withmartian.com">narmeen@withmartian.com</a>
+    </p>
+    <p class="prose small">
+      I am always glad to hear from people working on steering, representation geometry,
+      or making interpretability results easier to trust. Code lives on
+      <a href="https://github.com/Narmeen07">GitHub</a>.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span>© 2026 Narmeen Oozeer</span>
+  <span>Last updated December 2026</span>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 64 64">
+    <rect width="64" height="64" rx="14" fill="#17181c"/>
+    <path d="M33.7 27.2 L32.5 26.9 L31.2 26.8 L29.9 27.0 L28.6 27.4 L27.4 28.1 L26.3 29.0 L25.4 30.1 L24.7 31.4 L24.3 32.8 L24.1 34.3 L24.3 35.9 L24.7 37.4 L25.5 38.9 L26.5 40.3 L27.8 41.5 L29.4 42.4 L31.1 43.1 L32.9 43.4 L34.8 43.4 L36.7 43.0 L38.6 42.3 L40.3 41.2 L41.8 39.8 L43.1 38.1 L44.0 36.2 L44.6 34.1 L44.8 31.9 L44.6 29.6 L44.0 27.4 L42.9 25.3 L41.5 23.3 L39.7 21.6 L37.6 20.2 L35.3 19.2 L32.7 18.6 L30.1 18.5 L27.4 18.8 L24.8 19.6 L22.4 20.9 L20.2 22.6 L18.3 24.7 L16.8 27.1 L15.8 29.8 L15.3 32.7 L15.3 35.7 L15.9 38.7 L17.0 41.6 L18.7 44.3 L20.9 46.7 L23.5 48.7 L26.4 50.2 L29.7 51.2 L33.1 51.6 L36.5 51.3 L39.9 50.5 L43.1 49.0 L46.0 46.9 L48.5 44.3 L50.5 41.2 L51.9 37.8 L52.7 34.2 L52.7 30.4" fill="none" stroke="#fbfaf6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="52.7" cy="30.4" r="4.2" fill="#e2573a"/>
+  </symbol>
+</svg>
+
+<script src="assets/site.js" defer></script>
+<script src="assets/land-dots.js" defer></script>
+<script src="assets/globe.js" defer></script>
+</body>
+</html>
