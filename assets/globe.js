@@ -14,6 +14,8 @@
   const ctx = canvas.getContext('2d');
   const fig = canvas.closest('.trip');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // <canvas data-chords="off"> hides the red straight lines through the planet (simple.html).
+  const CHORDS = canvas.dataset.chords !== 'off';
 
   const INK = '#17181c', PAPER = '#fbfaf6', CORAL = '#e2573a', LAND = '#2f8a87', RULE = '#d9d3c6';
   const R_KM = 6371, RAD = Math.PI / 180;
@@ -193,7 +195,7 @@
     }
 
     // straight lines through the planet
-    for (let i = 0; i < LEGS.length; i++) {
+    if (CHORDS) for (let i = 0; i < LEGS.length; i++) {
       const l = LEGS[i], p = prog[i]; if (p <= 0) continue;
       const fade = focusLeg >= 0 && focusLeg !== i ? 0.25 : 1;
       const a = proj(l.a), ax = a[0], ay = a[1];
